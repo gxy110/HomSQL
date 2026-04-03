@@ -1,5 +1,6 @@
 #include <cstdint>
 #include <cassert>
+#include <filesystem>
 #include <iostream>
 #include <signal.h>
 
@@ -16,11 +17,26 @@
 using namespace std;
 using namespace boost::asio;
 using namespace seal;
+namespace fs = std::filesystem;
+
+namespace {
+void remove_bin_files(const fs::path& root)
+{
+    if (!fs::exists(root)) {
+        return;
+    }
+
+    for (const auto& entry : fs::recursive_directory_iterator(root)) {
+        if (entry.is_regular_file() && entry.path().extension() == ".bin") {
+            fs::remove(entry.path());
+        }
+    }
+}
+}  // namespace
 
 int main()
 {
-    const char* command = "find /HOMSQL/test/data -type f -name \"*.bin\" -exec rm -f {} \\;";
-    std::system(command);
+    remove_bin_files("../../test/data");
 
     std::unordered_map<std::string, std::string> configMap;
     Config myConfig;

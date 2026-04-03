@@ -1,6 +1,6 @@
 # config file paths here
 # path for 'ciphertexts' should be a directory 
-# load path should be absolute path!
+# load path can use paths relative to the runtime directory.
 # Config class is defined in 'config.h'
 # When adding varibles in Config, remember to add them in 'initializeConfig()'.
 # This config is very terrible but I don't have time to improve it. 
@@ -11,21 +11,21 @@ client_plain_data_csv = ../../test/data/csv/client_50.csv
 client_plain_intersection_csv =../../test/data/csv/client_intersection.csv
 client_relin_keys_save_path = ../../test/data/client_relin_keys.bin
 client_ciphertexts_save_path = ../../test/data/client_ciphertexts
-client_ciphertexts_load_path = /HOMSQL/test/data/client_received_ciphertexts
+client_ciphertexts_load_path = ../../test/data/client_received_ciphertexts
 client_vector_save_path = ../../test/data/client_owned_column_names.bin
-client_vector_load_path = /HOMSQL/test/data/client_received_column_names.bin
+client_vector_load_path = ../../test/data/client_received_column_names.bin
 client_ssh_private_key_path = ../../test/ssh_keys/client_key
 
 # paths of server
 server_plain_data_csv = ../../test/data/csv/server_500.csv
-server_get_intersection_path =/HOMSQL/test/data/csv/server_get_intersection.csv
+server_get_intersection_path = ../../test/data/csv/server_get_intersection.csv
 server_plain_intersection_csv = ../../test/data/csv/server_intersection.csv
 server_plain_data = ../../test/data/server_plain_data
-server_relin_keys_load_path = /HOMSQL/test/data/server_relin_keys.bin
+server_relin_keys_load_path = ../../test/data/server_relin_keys.bin
 server_ciphertexts_save_path = ../../test/data/server_ciphertexts
-server_ciphertexts_load_path = /HOMSQL/test/data/server_received_ciphertexts
+server_ciphertexts_load_path = ../../test/data/server_received_ciphertexts
 server_vector_save_path = ../../test/data/server_owned_column_names.bin
-server_vector_load_path = /HOMSQL/test/data/server_received_column_names.bin
+server_vector_load_path = ../../test/data/server_received_column_names.bin
 server_select_res_path = ../../test/data/server_select_result
 server_ssh_private_key_path = ../../test/ssh_keys/server_key
 

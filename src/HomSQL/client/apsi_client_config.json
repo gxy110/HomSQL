@@ -3,8 +3,8 @@
     "threads": "1",
     "silent": "true",
     "logLevel": "info",
-    "queryFile": "/HOMSQL/test/data/csv/client_id_50_new.csv",
-    "outFile": "/HOMSQL/test/data/csv/intersection_new.csv",
+    "queryFile": "../../test/data/csv/client_id_50_new.csv",
+    "outFile": "../../test/data/csv/intersection_new.csv",
     "ipAddr": "127.0.0.1",
     "port": "12345"
 }

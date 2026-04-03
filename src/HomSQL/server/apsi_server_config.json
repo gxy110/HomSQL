@@ -3,8 +3,8 @@
     "threads": "1",
     "silent": "true",
     "logLevel": "info",
-    "dbFile": "/HOMSQL/test/data/csv/server_id_500_new.csv",
-    "paramsFile": "/HOMSQL/test/parameters/1M-256.json",
+    "dbFile": "../../test/data/csv/server_id_500_new.csv",
+    "paramsFile": "../../test/parameters/1M-256.json",
     "port": "12345",
     "nonceByteCount": "",
     "compress": ""

@@ -8,7 +8,7 @@
 int main() {
     std::string logFile, threads, silent, logLevel, dbFile, paramsFile, port, nonceByteCount, compress;
     threads = "1";
-    //dbFile = "/HOMSQL/test/apsi_cli/db.csv";
+    // dbFile = "../../test/apsi_cli/db.csv";
     dbFile = "../../test/data/csv/server_id_500.csv";
     paramsFile = "../../test/parameters/1M-256.json";
     compress = "true";

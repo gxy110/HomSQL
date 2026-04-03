@@ -1,0 +1,62 @@
+# IDE and editor settings
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*.user
+*.userossc
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# CMake and build directories
+build/
+build-*/
+build*/
+cmake-build-*/
+out/
+bin/
+lib/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+Makefile
+build.ninja
+.ninja_*
+*.ninja
+
+# Compiler and linker outputs
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.exp
+*.idb
+*.ilk
+*.pdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Runtime data and local secrets
+/evalkey/
+/data/
+.env
+.env.*
+test/ssh_keys/

@@ -1,4 +1,5 @@
 FROM ubuntu:22.04
+ARG HOMSQL_HOME=/HOMSQL
 #install build dependencies
 RUN apt-get update
 # RUN sed -i 's/archive.ubuntu.com/mirrors.aliyun.com/g' /etc/apt/sources.list
@@ -18,7 +19,7 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get update -y && apt-get install -y opens
 
 
 # 配置 SSH
-COPY . /HOMSQL
+COPY . ${HOMSQL_HOME}
 RUN mkdir /var/run/sshd
 RUN mkdir -p /.ssh && touch /.ssh/authorized_keys
 COPY test/ssh_keys/client_key.pub /.ssh/client_key.pub
@@ -28,6 +29,6 @@ RUN cat /.ssh/server_key.pub >> /.ssh/authorized_keys
 RUN chmod 600 /.ssh/authorized_keys
 
 # Build HOMSQL
-RUN mkdir /HOMSQL/build
-WORKDIR /HOMSQL/build
+RUN mkdir ${HOMSQL_HOME}/build
+WORKDIR ${HOMSQL_HOME}/build
 RUN cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++-10 -DSEAL_THROW_ON_TRANSPARENT_CIPHERTEXT=OFF && make -j4
